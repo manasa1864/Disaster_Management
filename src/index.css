@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, Menlo, monospace;
+  --color-ink: #111827;
+  --color-muted: #6b7280;
+  --color-faint: #8a92a0;
+  --color-line: #e8eaee;
+  --color-surface: #f5f6f8;
+  --color-tile: #f7f8fa;
+  --color-track: #eceef2;
+  --color-accent: #3b5bdb;
+  --color-accent-dark: #3250c4;
+  --color-accent-soft: #eef2ff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-size: 14px;
+  line-height: normal;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d3d8df transparent;
+}
